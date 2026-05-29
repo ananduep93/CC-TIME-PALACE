@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC Time Palace | Premium Luxury Horology & Watches</title>
+    <meta name="description" content="Experience unparalleled horological craftsmanship. Explore our curated selection of luxury, sports, classic, smart, and couple watches at CC Time Palace.">
+    <meta name="keywords" content="luxury watches, premium horology, CC Time Palace, sports watches, smart watches, classic watches, swiss timepieces">
+    <meta name="author" content="CC Time Palace">
+
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="Assets/Icons/logo.png">
+</head>
+<body>
+
+    <!-- Glassmorphism Floating Pill Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo" id="nav-logo-link">
+                <img src="Assets/Icons/logo.png" alt="CC Time Palace Logo" class="logo-img">
+                <span>CC TIME PALACE</span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#showcase" class="nav-link">Featured</a></li>
+                <li><a href="#about" class="nav-link">Our Legacy</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Shops</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="nav-btn" id="search-btn-trigger" aria-label="Search Collection">
+                    <i data-lucide="search"></i>
+                </button>
+                <button class="nav-btn" id="wishlist-btn-trigger" aria-label="View Wishlist">
+                    <i data-lucide="heart"></i>
+                </button>
+                <a href="#contact" class="btn btn-secondary" id="navbar-inquire-btn">Inquire Now</a>
+                
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fullscreen Hero Section -->
+    <section class="hero" id="home">
+        <!-- Floating aesthetic backgrounds -->
+        <div class="glowing-bg bg-pos-1"></div>
+        <div class="glowing-bg bg-pos-2"></div>
+
+
+        
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-subtitle">Timex Chronographs & Masterpieces</span>
+                <h1 class="hero-title">
+                    The Palace Of <span>Temporal Artistry</span>
+                </h1>
+                <p class="hero-desc">
+                    CC Time Palace bridges the gap between classic Swiss engineering and modern luxury aesthetics. Every timepiece in our shop represents centuries of mastery and style.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#showcase" class="btn btn-primary" id="hero-explore-cta">Explore Collection <i data-lucide="arrow-right"></i></a>
+                    <a href="#about" class="btn btn-secondary" id="hero-legacy-cta">Our Story</a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Watch Categories Section -->
+    <section class="section-padding" id="categories">
+        <div class="container">
+            <div class="categories-header">
+                <span class="section-subtitle" data-aos="fade-up">Curated Styles</span>
+                <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Watch Architectures</h2>
+            </div>
+
+            <div class="categories-grid">
+                <!-- Category 1 -->
+                <a href="#showcase" class="category-card" data-category="luxury" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="crown"></i>
+                    </div>
+                    <h3>Luxury Watches</h3>
+                    <p>Rare complex dials crafted with pure gold and precious materials.</p>
+                    <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                </a>
+
+                <!-- Category 2 -->
+                <a href="#showcase" class="category-card" data-category="smart" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="cpu"></i>
+                    </div>
+                    <h3>Smart Watches</h3>
+                    <p>Futuristic hybrid connectivity blended with premium metal casing.</p>
+                    <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                </a>
+
+                <!-- Category 3 -->
+                <a href="#showcase" class="category-card" data-category="sports" data-aos="fade-up" data-aos-delay="300">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="compass"></i>
+                    </div>
+                    <h3>Sports Watches</h3>
+                    <p>Extreme grade titanium build, scratch resistant, water resistant.</p>
+                    <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                </a>
+
+                <!-- Category 4 -->
+                <a href="#showcase" class="category-card" data-category="classic" data-aos="fade-up" data-aos-delay="400">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <h3>Classic Watches</h3>
+                    <p>Hand-wound mechanical movements reflecting the golden age.</p>
+                    <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                </a>
+
+                <!-- Category 5 -->
+                <a href="#showcase" class="category-card" data-category="couple" data-aos="fade-up" data-aos-delay="500">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="heart-handshake"></i>
+                    </div>
+                    <h3>Couple Watches</h3>
+                    <p>Perfect symmetry designed for shared timelines and memories.</p>
+                    <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Watches Showcase Section -->
+    <section class="section-padding" id="showcase" style="position: relative;">
+        <div class="glowing-bg bg-pos-3"></div>
+        <div class="container">
+            <div class="featured-header">
+                <div>
+                    <span class="section-subtitle" data-aos="fade-up">Horology Spotlights</span>
+                    <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Featured Masterpieces</h2>
+                </div>
+                <div class="featured-filter" data-aos="fade-up" data-aos-delay="200">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="luxury">Luxury</button>
+                    <button class="filter-btn" data-filter="smart">Smart</button>
+                    <button class="filter-btn" data-filter="sports">Sports</button>
+                    <button class="filter-btn" data-filter="classic">Classic</button>
+                    <button class="filter-btn" data-filter="couple">Couple</button>
+                </div>
+            </div>
+
+            <div class="featured-grid">
+                <!-- Watch Card 1 -->
+                <article class="watch-card" data-category="luxury" data-aos="fade-up" data-aos-delay="100">
+                    <span class="badge">Signature</span>
+                    <button class="wishlist-btn" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                    <div class="watch-image-container">
+                        <img src="Assets/Images/Screenshot 2026-05-29 155938.png" alt="Emerald Sovereign Chrono" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <span class="watch-brand">CC Premium</span>
+                        <h3 class="watch-name">Emerald Sovereign Chrono</h3>
+                        <div class="watch-rating">
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <span>5.0 (212 reviews)</span>
+                        </div>
+                        <div class="watch-footer">
+                            <span class="watch-price">$18,500</span>
+                            <button class="buy-btn" aria-label="Inquire about Emerald Sovereign Chrono"><i data-lucide="shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Watch Card 2 (Spotlight Card with glow) -->
+                <article class="watch-card spotlight" data-category="sports" data-aos="fade-up" data-aos-delay="200">
+                    <span class="badge">Spotlight</span>
+                    <button class="wishlist-btn" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                    <div class="watch-image-container">
+                        <img src="Assets/Images/Screenshot 2026-05-29 155951.png" alt="Sage Maritime Diver" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <span class="watch-brand">CC Sport</span>
+                        <h3 class="watch-name">Sage Maritime Diver</h3>
+                        <div class="watch-rating">
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star"></i>
+                            <span>4.9 (150 reviews)</span>
+                        </div>
+                        <div class="watch-footer">
+                            <span class="watch-price">$12,400</span>
+                            <button class="buy-btn" aria-label="Inquire about Sage Maritime Diver"><i data-lucide="shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Watch Card 3 -->
+                <article class="watch-card" data-category="classic" data-aos="fade-up" data-aos-delay="300">
+                    <span class="badge">Rare</span>
+                    <button class="wishlist-btn" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                    <div class="watch-image-container">
+                        <img src="Assets/Images/Screenshot 2026-05-29 160008.png" alt="Imperial Gold Tourbillon" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <span class="watch-brand">CC Classic</span>
+                        <h3 class="watch-name">Imperial Gold Tourbillon</h3>
+                        <div class="watch-rating">
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <span>5.0 (88 reviews)</span>
+                        </div>
+                        <div class="watch-footer">
+                            <span class="watch-price">$32,000</span>
+                            <button class="buy-btn" aria-label="Inquire about Imperial Gold Tourbillon"><i data-lucide="shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Watch Card 4 -->
+                <article class="watch-card" data-category="smart" data-aos="fade-up" data-aos-delay="400">
+                    <button class="wishlist-btn" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                    <div class="watch-image-container">
+                        <img src="Assets/Images/Screenshot 2026-05-29 160020.png" alt="Aether Intellect Gold" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <span class="watch-brand">CC Smart</span>
+                        <h3 class="watch-name">Aether Intellect Gold</h3>
+                        <div class="watch-rating">
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star"></i>
+                            <span>4.8 (340 reviews)</span>
+                        </div>
+                        <div class="watch-footer">
+                            <span class="watch-price">$4,500</span>
+                            <button class="buy-btn" aria-label="Inquire about Aether Intellect Gold"><i data-lucide="shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Watch Card 5 -->
+                <article class="watch-card" data-category="classic" data-aos="fade-up" data-aos-delay="100">
+                    <button class="wishlist-btn" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                    <div class="watch-image-container">
+                        <img src="Assets/Images/Screenshot 2026-05-29 160034.png" alt="Regal Rose-Gold Moonphase" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <span class="watch-brand">CC Classic</span>
+                        <h3 class="watch-name">Regal Rose-Gold Moonphase</h3>
+                        <div class="watch-rating">
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <span>4.9 (110 reviews)</span>
+                        </div>
+                        <div class="watch-footer">
+                            <span class="watch-price">$24,500</span>
+                            <button class="buy-btn" aria-label="Inquire about Regal Rose-Gold Moonphase"><i data-lucide="shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Watch Card 6 -->
+                <article class="watch-card" data-category="couple" data-aos="fade-up" data-aos-delay="200">
+                    <span class="badge">Bestseller</span>
+                    <button class="wishlist-btn" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                    <div class="watch-image-container">
+                        <img src="Assets/Images/Screenshot 2026-05-29 160042.png" alt="Eternity Duo Sage (Set)" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <span class="watch-brand">CC Couple</span>
+                        <h3 class="watch-name">Eternity Duo Sage (Set)</h3>
+                        <div class="watch-rating">
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <span>5.0 (65 reviews)</span>
+                        </div>
+                        <div class="watch-footer">
+                            <span class="watch-price">$29,000</span>
+                            <button class="buy-btn" aria-label="Inquire about Eternity Duo Sage"><i data-lucide="shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Watch Card 7 -->
+                <article class="watch-card" data-category="sports" data-aos="fade-up" data-aos-delay="300">
+                    <button class="wishlist-btn" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                    <div class="watch-image-container">
+                        <img src="Assets/Images/Screenshot 2026-05-29 160050.png" alt="Vanguard Emerald Chronograph" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <span class="watch-brand">CC Sport</span>
+                        <h3 class="watch-name">Vanguard Emerald Chrono</h3>
+                        <div class="watch-rating">
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star"></i>
+                            <span>4.9 (124 reviews)</span>
+                        </div>
+                        <div class="watch-footer">
+                            <span class="watch-price">$15,800</span>
+                            <button class="buy-btn" aria-label="Inquire about Vanguard Emerald Chrono"><i data-lucide="shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Watch Card 8 (Spotlight Card with glow) -->
+                <article class="watch-card spotlight" data-category="luxury" data-aos="fade-up" data-aos-delay="400">
+                    <span class="badge">Spotlight</span>
+                    <button class="wishlist-btn" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                    <div class="watch-image-container">
+                        <img src="Assets/Images/Screenshot 2026-05-29 160123.png" alt="Grandmaster Skeleton Gold" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <span class="watch-brand">CC Premium</span>
+                        <h3 class="watch-name">Grandmaster Skeleton Gold</h3>
+                        <div class="watch-rating">
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <i data-lucide="star" style="fill: var(--color-gold);"></i>
+                            <span>5.0 (42 reviews)</span>
+                        </div>
+                        <div class="watch-footer">
+                            <span class="watch-price">$42,000</span>
+                            <button class="buy-btn" aria-label="Inquire about Grandmaster Skeleton Gold"><i data-lucide="shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding about" id="about">
+        <div class="container about-grid">
+            <div class="about-visual" data-aos="fade-right">
+                <!-- Use screenshot as representation of luxury workshop/store aesthetic -->
+                <img src="Assets/Images/Screenshot 2026-05-29 160134.png" alt="CC Time Palace Watch Showroom">
+                <div class="about-experience-badge">
+                    <h4>25+</h4>
+                    <p>Years of Legacy Horology</p>
+                </div>
+            </div>
+
+            <div class="about-content" data-aos="fade-left">
+                <span class="section-subtitle">Horological Legacy</span>
+                <h2>Crafting Timeless Masterpieces Since 2001</h2>
+                <p class="about-desc">
+                    Founded in the heart of metropolitan heritage, CC Time Palace is dedicated to the preservation and promotion of luxury horology. Our carefully curated inventory features mechanical skeletal structures, astronomical complications, and diamond-studded bezels that capture moments in absolute beauty.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="25" data-suffix="+">0+</h3>
+                        <p>Years Legacy</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="10000" data-suffix="+">0+</h3>
+                        <p>Clients</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="50" data-suffix="+">0+</h3>
+                        <p>Showrooms</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding testimonials" id="testimonials">
+        <div class="container">
+            <div class="categories-header">
+                <span class="section-subtitle" data-aos="fade-up">Elite Reviews</span>
+                <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Bespoke Experiences</h2>
+            </div>
+
+            <div class="testimonials-slider-container" data-aos="zoom-in">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <span class="testimonial-quote-icon">“</span>
+                            <blockquote class="testimonial-quote">
+                                CC Time Palace completely redefine luxury. The Emerald Sovereign Chrono is not just a watch; it is a masterpiece that draws conversation in every boardroom. The concierge guidance was exquisite.
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <!-- Fallback or representation image -->
+                                    <img src="Assets/Images/Screenshot 2026-05-29 160206.png" alt="Eleanor Vance">
+                                </div>
+                                <span class="author-name">Eleanor Vance</span>
+                                <span class="author-role">Luxury Asset Collector</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <span class="testimonial-quote-icon">“</span>
+                            <blockquote class="testimonial-quote">
+                                The hand-wound movement of the Imperial Gold Tourbillon has run flawlessly. It has a beautiful classic feel with that rich emerald styling. A flawless addition to my legacy collection.
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="Assets/Images/Screenshot 2026-05-29 160206.png" alt="Alistair Thorne">
+                                </div>
+                                <span class="author-name">Alistair Thorne</span>
+                                <span class="author-role">Aesthetic Designer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <span class="testimonial-quote-icon">“</span>
+                            <blockquote class="testimonial-quote">
+                                Extremely responsive touch capabilities on the Aether Intellect, yet looks exactly like an expensive analogue gold timepiece. The perfect bridge between future utility and heritage fashion.
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="Assets/Images/Screenshot 2026-05-29 160206.png" alt="Seraphina Croft">
+                                </div>
+                                <span class="author-name">Seraphina Croft</span>
+                                <span class="author-role">Tech Entrepreneur</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Slider Controls -->
+                <div class="testimonial-ctrls">
+                    <button class="slider-arrow" id="slider-prev" aria-label="Previous Testimonial"><i data-lucide="arrow-left"></i></button>
+                    <div class="slider-dots" id="slider-dots"></div>
+                    <button class="slider-arrow" id="slider-next" aria-label="Next Testimonial"><i data-lucide="arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Locations & Contact Section -->
+    <section class="section-padding contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="section-subtitle">Our Watch Shops</span>
+                    <h2 class="section-title">Visit CC Time Palace</h2>
+                    <p class="contact-desc">
+                        Visit our showrooms in Mukkam and Thiruvambadi to explore our premium collection of luxury, smart, sports, classic, and couple watches. Our experts are ready to assist you with sales, professional watch servicing, strap adjustments, battery replacements, and advice.
+                    </p>
+
+                    <div class="contact-cards">
+                        <!-- Card 1: Mukkam -->
+                        <div class="contact-card">
+                            <div class="contact-icon"><i data-lucide="store"></i></div>
+                            <div>
+                                <h4>Mukkam Showroom</h4>
+                                <p>Kozhikode Road, Mukkam, Kerala</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; margin-top: 0.25rem;">Phone: 7012757103</p>
+                            </div>
+                            <div style="display: flex; gap: 0.5rem; width: 100%; margin-top: 1rem;">
+                                <a href="tel:7012757103" class="btn btn-secondary" style="flex: 1; padding: 0.5rem 1rem; font-size: 0.75rem; justify-content: center;"><i data-lucide="phone"></i> Call</a>
+                                <a href="https://wa.me/917012757103" target="_blank" class="btn btn-primary" style="flex: 1; padding: 0.5rem 1rem; font-size: 0.75rem; justify-content: center;"><i data-lucide="message-square"></i> WhatsApp</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Thiruvambadi -->
+                        <div class="contact-card">
+                            <div class="contact-icon"><i data-lucide="store"></i></div>
+                            <div>
+                                <h4>Thiruvambadi Showroom</h4>
+                                <p>Main Junction, Thiruvambadi, Kerala</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; margin-top: 0.25rem;">Phone: 9495050478</p>
+                            </div>
+                            <div style="display: flex; gap: 0.5rem; width: 100%; margin-top: 1rem;">
+                                <a href="tel:9495050478" class="btn btn-secondary" style="flex: 1; padding: 0.5rem 1rem; font-size: 0.75rem; justify-content: center;"><i data-lucide="phone"></i> Call</a>
+                                <a href="https://wa.me/919495050478" target="_blank" class="btn btn-primary" style="flex: 1; padding: 0.5rem 1rem; font-size: 0.75rem; justify-content: center;"><i data-lucide="message-square"></i> WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials-wrapper">
+                        <h5>Join the CC Time Club</h5>
+                        <div class="contact-socials">
+                            <a href="#" class="social-circle" aria-label="Instagram Profile"><i data-lucide="instagram"></i></a>
+                            <a href="#" class="social-circle" aria-label="Facebook Page"><i data-lucide="facebook"></i></a>
+                            <a href="#" class="social-circle" aria-label="YouTube Channel"><i data-lucide="youtube"></i></a>
+                            <a href="#" class="social-circle" aria-label="Twitter Profile"><i data-lucide="twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-interactive" data-aos="fade-left">
+                    <form class="contact-form" id="boutique-contact-form">
+                        <!-- Anti-spam Honeypot -->
+                        <input type="text" id="form-honeypot" style="display:none;" tabindex="-1" autocomplete="off">
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Your Full Name</label>
+                                <input type="text" id="form-name" class="form-control" placeholder="e.g. Anand Dev" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" class="form-control" placeholder="e.g. anand@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-preference">Watch Category Interest</label>
+                            <select id="form-preference" class="form-control">
+                                <option value="luxury">Luxury Watches</option>
+                                <option value="smart">Smart Watches</option>
+                                <option value="sports">Sports Watches</option>
+                                <option value="classic">Classic Watches</option>
+                                <option value="couple">Couple Watches</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Your Message / Special Requests</label>
+                            <textarea id="form-message" class="form-control" placeholder="Describe any watch requirements, sizing, or general showroom inquiries..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" id="form-submit-btn">Send Shop Inquiry <i data-lucide="send"></i></button>
+                        <div class="form-status" id="form-status-msg"></div>
+                    </form>
+
+                    <!-- Google Maps Embed -->
+                    <div class="map-wrapper">
+                        <iframe src="https://maps.google.com/maps?q=Mukkam,%20Kozhikode,%20Kerala,%20India&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="320" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="CC Time Palace Shop Locations Map"></iframe>
+                        <a href="https://share.google/w9ljqLYgQ1qSJhxLo" target="_blank" class="btn btn-primary" style="margin-top: 1.5rem; width: 100%; display: inline-flex; justify-content: center; gap: 0.5rem; align-items: center;"><i data-lucide="map-pin"></i> Open Location in Google Maps <i data-lucide="external-link"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo" id="footer-logo-link">
+                        <img src="Assets/Icons/logo.png" alt="CC Time Palace Logo" class="logo-img" style="filter: brightness(0) invert(1);">
+                        <span>CC TIME PALACE</span>
+                    </a>
+                    <p class="footer-desc">
+                        Providing the finest temporal craftsmanship and curated chronographs since 2001. Premium watch shop showrooms.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="#showcase">Luxury Sovereigns</a></li>
+                        <li><a href="#showcase">Aether Smart Series</a></li>
+                        <li><a href="#showcase">Vanguard Divers</a></li>
+                        <li><a href="#showcase">Mechanical Classics</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Watch Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">Heritage Story</a></li>
+                        <li><a href="#contact">Mukkam Shop</a></li>
+                        <li><a href="#contact">Thiruvambadi Shop</a></li>
+                        <li><a href="#contact">Location Guide</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4 class="footer-title">Temporal Newsletter</h4>
+                    <p>Subscribe to receive notifications on low-batch skeletal releases, auctions, and private viewings.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your premium email..." required aria-label="Newsletter Email Input">
+                        <button type="submit" class="newsletter-btn" aria-label="Subscribe to Newsletter"><i data-lucide="arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 CC Time Palace. All rights reserved. Horology Atelier.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Horologist Registry</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Watch Inquire Pop-Up Modal -->
+    <div class="modal" id="quick-inquire-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close Inquiry Modal"><i data-lucide="x"></i></button>
+            <h3 id="modal-title-header">Inquire About This Watch</h3>
+            <p class="modal-desc">Interested in this watch? Leave your details below and our shop representatives will contact you shortly:</p>
+            
+            <div style="background-color: var(--color-bg-light); border: 1px solid var(--glass-border); border-radius: 16px; padding: 1.5rem; margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center;">
+                <span id="modal-watch-title" style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-emerald); font-weight: 600;">Emerald Sovereign Chrono</span>
+                <span id="modal-watch-price" style="font-family: var(--font-primary); font-size: 1.1rem; font-weight: 700; color: var(--color-gold);">$18,500</span>
+            </div>
+
+            <form class="contact-form" id="modal-inquire-form">
+                <div class="form-group">
+                    <label for="modal-name">Your Name</label>
+                    <input type="text" id="modal-name" class="form-control" placeholder="e.g. Anand Dev" required>
+                </div>
+                <div class="form-group">
+                    <label for="modal-phone">Mobile / Phone Number</label>
+                    <input type="tel" id="modal-phone" class="form-control" placeholder="e.g. 7012757103" required>
+                </div>
+                <div class="form-group">
+                    <label for="modal-notes">Inquiry Message / Request (Optional)</label>
+                    <input type="text" id="modal-notes" class="form-control" placeholder="e.g. I would like to check availability at the Mukkam shop...">
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;" id="modal-submit-btn">Send Inquiry <i data-lucide="check-circle"></i></button>
+                <div class="form-status" id="modal-form-status-msg"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Vendor Libraries (CDNs for robust execution) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Scripts -->
+    <script>
+        // Pre-initialize Lucide Icons immediately to prevent visual flash
+        lucide.createIcons();
+    </script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
