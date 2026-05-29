@@ -10,7 +10,27 @@
 
     <!-- CSS Links -->
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=1.3">
+
+    <!-- Mobile Hero Contrast & Visibility Overrides (Bypasses local browser caching) -->
+    <style>
+        @media (max-width: 992px) {
+            .hero {
+                background: url('Assets/Images/background.jpg') no-repeat center 48% / cover !important;
+                align-items: flex-start !important;
+                padding-top: 140px !important;
+            }
+            .hero-title, .hero-title span {
+                color: #FFFFFF !important;
+                text-shadow: 0 3px 15px rgba(3, 37, 57, 0.7) !important;
+            }
+            .hero-ctas {
+                margin-top: 360px !important; /* Pushes buttons completely below the centered watch face */
+                width: 100% !important;
+                justify-content: center !important;
+            }
+        }
+    </style>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="Assets/Icons/logo.png">
@@ -60,13 +80,9 @@
         
         <div class="container hero-grid">
             <div class="hero-content">
-                <span class="hero-subtitle">Timex Chronographs & Masterpieces</span>
                 <h1 class="hero-title">
                     The Palace Of <span>Temporal Artistry</span>
                 </h1>
-                <p class="hero-desc">
-                    CC Time Palace bridges the gap between classic Swiss engineering and modern luxury aesthetics. Every timepiece in our shop represents centuries of mastery and style.
-                </p>
                 <div class="hero-ctas">
                     <a href="#showcase" class="btn btn-primary" id="hero-explore-cta">Explore Collection <i data-lucide="arrow-right"></i></a>
                     <a href="#about" class="btn btn-secondary" id="hero-legacy-cta">Our Story</a>
